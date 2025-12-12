@@ -312,7 +312,9 @@ header.scrolled .nav-links.desktop-nav a.active {
 
 /* When toggler is checked, slide menu in */
 .toggler:checked~.mobile-menu {
-   width: 70%;
+   width: 60vw;
+   /* half-ish screen */
+   max-width: 280px;
 }
 
 /* Styling the mobile menu list */
@@ -334,7 +336,7 @@ header.scrolled .nav-links.desktop-nav a.active {
 .mobile-menu>div>ul>li>a {
    color: #0F172A;
    text-decoration: none;
-   font-size: 2rem;
+   font-size: 1.5rem;
    font-weight: 600;
    font-family: 'Poppins', sans-serif;
    transition: color 0.3s ease;
@@ -1066,6 +1068,9 @@ HERO
    }
 }
 
+body.menu-open {
+   overflow: hidden;
+}
 
 
 /* ------------------------------
@@ -1105,4 +1110,5 @@ RESPONSIVE BREAKPOINTS
    .feature-img {
       height: 140px;
    }
+
 }

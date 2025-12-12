@@ -237,8 +237,14 @@
         document.querySelectorAll('.mobile-menu a').forEach(link => {
             link.addEventListener("click", () => {
                 toggler.checked = false;
+                document.body.classList.remove("menu-open");
             });
         });
+
+        toggler.addEventListener("change", () => {
+            document.body.classList.toggle("menu-open", toggler.checked);
+        });
+
 
         // ------------------------------
         // SMOOTH SCROLL FOR NAV LINKS
